@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/((?!Hedi_Choukeni_CV\\.pdf|assets/|models/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
